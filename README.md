@@ -1,21 +1,14 @@
 <div align="center">
 
-<p align = "center">
-	<img src = "https://komarev.com/ghpvc/?username=GiqhDev&style=plastic&color=blueviolet" alt = "Profile Views"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=GiqhDev&style=plastic&color=blueviolet" alt="Profile views" />
 
-<div align="center" width="100%">
-  <img src="giqhdev_banner.png" alt="GiqhDev Banner" width="100%" />
-</div>
+<img src="giqhdev_banner.webp" alt="GiqhDev banner" width="100%" />
 
-# <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">, I'm <a href="https://100rabhcsmc.github.io/Me.io/" target="blank">Gustavo Quintana Hidalgo</a></h1> 
+<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="" />, I'm <a href="https://www.linkedin.com/in/gustavo-quintana-hidalgo-38a7462a3" target="_blank" rel="noopener noreferrer">Gustavo Quintana Hidalgo</a></h1>
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20developer;Backend%20developer;Always%20learning%20new%20things;Feel%20free%20to%20look%20around%20%F0%9F%91%80;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?lines=Software%20Developer;Backend%20Developer;Always%20learning%20new%20things;Feel%20free%20to%20look%20around%20%F0%9F%91%80;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&font=Fira+Code&center=true&width=440&height=45" alt="Software developer, backend developer, always learning new things" />
 
 [![GitHub Followers](https://img.shields.io/github/followers/GiqhDev?label=Follow&style=social)](https://github.com/GiqhDev)
-[![GitHub Stars](https://img.shields.io/github/stars/GiqhDev?style=social)](https://github.com/GiqhDev)
 
 </div>
 
@@ -23,21 +16,26 @@
 
 ## 🚀 About Me
 
-<img align="right" width=200px height=400px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
+<img align="right" width="170" alt="" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 
-💻 Software Developer with +4 years of experience building scalable applications using **.NET & C#**
+💻 Software Developer with 4+ years of experience building scalable applications using **.NET & C#**.
 
 ⚙️ Specialized in:
+
 - Backend development with **ASP.NET Core / Web API**
 - Frontend with **React & Blazor**
 - Cloud & DevOps using **Azure & Azure DevOps**
+- Databases: **SQL Server, PostgreSQL & SQLite**
 
-📍 Currently working as **Analista | Desarrollador**  
+📍 Currently working as **Analyst | Developer**
+
 📊 Experience building real-world systems like:
-- Contract management platforms  
-- SaaS solutions for business automation  
+
+- Contract management platforms
+- SaaS solutions for business automation
 
 💡 Currently building:
+
 > 💈 **BarberSaaS** — A platform to manage barbershops (appointments, services, availability, notifications)
 
 ---
@@ -46,9 +44,19 @@
 
 <div align="center">
 
-| Backend | Frontend | DevOps / Tools |
-|--------|---------|----------------|
-| <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,postgres,sqlite"/> | <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,js"/> | <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vscode,visualstudio,postman"/> |
+<p><strong>Backend</strong></p>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,sqlite" alt="C#, .NET, PostgreSQL, SQLite" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+
+<p><strong>Frontend</strong></p>
+
+<img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,js" alt="React, Bootstrap, HTML, CSS, JavaScript" />
+<img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor" />
+
+<p><strong>Cloud &amp; DevOps</strong></p>
+
+<img src="https://skillicons.dev/icons?i=azure,docker,git,github,githubactions,vscode,visualstudio,postman" alt="Azure, Docker, Git, GitHub, GitHub Actions, VS Code, Visual Studio, Postman" />
 
 </div>
 
@@ -56,12 +64,12 @@
 
 ## 🏗️ Architecture & Practices
 
-✔️ Clean Architecture  
-✔️ Hexagonal Architecture  
-✔️ Microservices  
-✔️ Event-driven systems  
-✔️ REST APIs  
-✔️ SOLID Principles  
+- ✔️ Clean Architecture
+- ✔️ Hexagonal Architecture
+- ✔️ Microservices
+- ✔️ Event-driven systems
+- ✔️ REST APIs
+- ✔️ SOLID Principles
 
 ---
 
@@ -71,53 +79,56 @@
 
 A SaaS platform for barbershops where users can:
 
-👉 Discover barbershops  
-👉 Check availability  
-👉 Book appointments  
-👉 Manage services  
+- 🔍 Discover barbershops
+- 📅 Check availability
+- ✅ Book appointments
+- 🛠️ Manage services
 
-🔧 Built with:
-- .NET Web API  
-- React / Blazor  
-- SQL Server  
-- Azure  
+**Built with:** .NET Web API · React / Blazor · SQL Server · Azure
+
+> 🚧 Currently in development. Interested in a walkthrough? [Get in touch](mailto:gustavoiqh95@gmail.com).
+
+<!-- TODO: add public repository or demo link when available -->
 
 ---
 
 ## 🖥️ Operating Systems
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu"/>
+
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu" alt="Windows, Linux, Ubuntu" />
+
 </div>
 
 ---
 
 ## 📊 GitHub Stats
-<div align="center"> 
-	
-![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/GiqhDev?cardType=level&theme=onedark&fontFamily=&preferLogin=false) ![](https://github-readme-streak-stats.herokuapp.com/?user=GiqhDev&theme=onedark&hide_border=false)
-<br>
 
-![](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=GiqhDev&theme=onedark&hide_border=false&langs_count=10&layout=compact&hide_border=true) ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GiqhDev&theme=onedark&hide_border=false)
+<div align="center">
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=GiqhDev&theme=tokyonight&hide_border=true" alt="GiqhDev's GitHub streak stats" />
+  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/GiqhDev?cardType=level&theme=tokyonight&fontFamily=&preferLogin=false" alt="GiqhDev's GitHub stats" />
+</p>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GiqhDev&theme=tokyonight" alt="GiqhDev's GitHub profile summary" width="100%" />
 
 </div>
 
 ---
 
-##  <h2 align="left" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h2>
+## 🤝 Connect with Me
 
-<div align="center"  class="icons-social" style="margin-left: 10px;">
+<div align="center">
 
 <a href="mailto:gustavoiqh95@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+  <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
 </a>
-
-<a href="https://linkedin.com/in/gustavo-quintana-hidalgo-38a7462a3">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://www.linkedin.com/in/gustavo-quintana-hidalgo-38a7462a3" target="_blank" rel="noopener noreferrer">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
-
-<a href="https://github.com/GiqhDev">
-<img src="https://skillicons.dev/icons?i=github"/>
+<a href="https://github.com/GiqhDev" target="_blank" rel="noopener noreferrer">
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
 </a>
 
 </div>
@@ -127,5 +138,3 @@ A SaaS platform for barbershops where users can:
 ## ⚡ Fun Fact
 
 I love building SaaS products and turning ideas into scalable systems 🚀
-
-Last Edited on: 25/03/2026
